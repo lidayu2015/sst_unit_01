@@ -1,0 +1,91 @@
+
+State Machine - |EPP|RXCON:U7|SapST
+Name SapST.SampleSt_S7 SapST.SampleSt_S6 SapST.SampleSt_S5 SapST.SampleSt_S4 SapST.SampleSt_S3 SapST.SampleSt_S2 SapST.SampleSt_S1 SapST.SampleSt_IDLE 
+SapST.SampleSt_IDLE 0 0 0 0 0 0 0 0 
+SapST.SampleSt_S1 0 0 0 0 0 0 1 1 
+SapST.SampleSt_S2 0 0 0 0 0 1 0 1 
+SapST.SampleSt_S3 0 0 0 0 1 0 0 1 
+SapST.SampleSt_S4 0 0 0 1 0 0 0 1 
+SapST.SampleSt_S5 0 0 1 0 0 0 0 1 
+SapST.SampleSt_S6 0 1 0 0 0 0 0 1 
+SapST.SampleSt_S7 1 0 0 0 0 0 0 1 
+
+State Machine - |EPP|RXCON:U7|RxST
+Name RxST.RxStates_P4 RxST.RxStates_P3 RxST.RxStates_P2 RxST.RxStates_P1 RxST.RxStates_Start RxST.RxStates_S7 RxST.RxStates_S6 RxST.RxStates_S5 RxST.RxStates_S4 RxST.RxStates_S3 RxST.RxStates_S2 RxST.RxStates_S1 RxST.RxStates_IDLE 
+RxST.RxStates_IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 
+RxST.RxStates_S1 0 0 0 0 0 0 0 0 0 0 0 1 1 
+RxST.RxStates_S2 0 0 0 0 0 0 0 0 0 0 1 0 1 
+RxST.RxStates_S3 0 0 0 0 0 0 0 0 0 1 0 0 1 
+RxST.RxStates_S4 0 0 0 0 0 0 0 0 1 0 0 0 1 
+RxST.RxStates_S5 0 0 0 0 0 0 0 1 0 0 0 0 1 
+RxST.RxStates_S6 0 0 0 0 0 0 1 0 0 0 0 0 1 
+RxST.RxStates_S7 0 0 0 0 0 1 0 0 0 0 0 0 1 
+RxST.RxStates_Start 0 0 0 0 1 0 0 0 0 0 0 0 1 
+RxST.RxStates_P1 0 0 0 1 0 0 0 0 0 0 0 0 1 
+RxST.RxStates_P2 0 0 1 0 0 0 0 0 0 0 0 0 1 
+RxST.RxStates_P3 0 1 0 0 0 0 0 0 0 0 0 0 1 
+RxST.RxStates_P4 1 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |EPP|RXFCS:U6_RXFCS|state
+Name state.CRC_st state.Read state.REV state.idle state.stop 
+state.idle 0 0 0 0 0 
+state.REV 0 0 1 1 0 
+state.Read 0 1 0 1 0 
+state.CRC_st 1 0 0 1 0 
+state.stop 0 0 0 1 1 
+
+State Machine - |EPP|RxBuff:U5_RxBUFF|p_state
+Name p_state.IDLE_typ p_state.ReadOnly_typ p_state.WRITE_typ 
+p_state.IDLE_typ 0 0 0 
+p_state.WRITE_typ 1 0 1 
+p_state.ReadOnly_typ 1 1 0 
+
+State Machine - |EPP|TXCON:U3_TXCON|CState
+Name CState.BITSTART CState.BITSTOP CState.BIT15 CState.BIT14 CState.BIT13 CState.BIT12 CState.BIT11 CState.BIT10 CState.BIT9 CState.BIT8 CState.BIT7 CState.BIT6 CState.BIT5 CState.BIT4 CState.BIT3 CState.BIT2 CState.BIT1 CState.BIT0 CState.START CState.IDLE 
+CState.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+CState.START 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+CState.BIT0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+CState.BIT1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+CState.BIT2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+CState.BIT3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+CState.BIT4 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+CState.BIT5 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+CState.BIT6 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+CState.BIT7 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+CState.BIT8 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+CState.BIT9 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+CState.BIT10 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+CState.BIT11 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+CState.BIT12 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+CState.BIT13 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+CState.BIT14 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+CState.BIT15 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+CState.BITSTOP 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+CState.BITSTART 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |EPP|TxFcs:U2_TxFcs|State
+Name State.TXWait4 State.TXWait2 State.TXCRC2 State.TXEND State.DELAY2 State.DELAY1 State.TXRUN State.READ State.TXEN State.IDLE 
+State.IDLE 0 0 0 0 0 0 0 0 0 0 
+State.TXEN 0 0 0 0 0 0 0 0 1 1 
+State.READ 0 0 0 0 0 0 0 1 0 1 
+State.TXRUN 0 0 0 0 0 0 1 0 0 1 
+State.DELAY1 0 0 0 0 0 1 0 0 0 1 
+State.DELAY2 0 0 0 0 1 0 0 0 0 1 
+State.TXEND 0 0 0 1 0 0 0 0 0 1 
+State.TXCRC2 0 0 1 0 0 0 0 0 0 1 
+State.TXWait2 0 1 0 0 0 0 0 0 0 1 
+State.TXWait4 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - |EPP|TxBuff:U1_TxBuff|state
+Name state.Stop_typ state.READ_typ state.WRITE_typ state.IDLE_typ 
+state.IDLE_typ 0 0 0 0 
+state.WRITE_typ 0 0 1 1 
+state.READ_typ 0 1 0 1 
+state.Stop_typ 1 0 0 1 
+
+State Machine - |EPP|ARQ:U0_ARQ|p_state
+Name p_state.TxDataFrameBufSts p_state.BufSts p_state.TxDataFrameSts p_state.IDLE 
+p_state.IDLE 0 0 0 0 
+p_state.TxDataFrameSts 0 0 1 1 
+p_state.BufSts 0 1 0 1 
+p_state.TxDataFrameBufSts 1 0 0 1 

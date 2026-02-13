@@ -1,0 +1,18 @@
+# 状态机名称
+状态机名称: LightMachine
+
+# 状态列表（每行一个状态，首行是初始状态）
+状态列表:
+Idle
+Red
+Green
+Yellow
+
+# 转换规则（当前状态,触发事件,目标状态,执行动作）
+转换规则:
+Idle,start,Red,turn_on_red_light
+Red,timeout,Green,turn_on_green_light
+Green,timeout,Yellow,turn_on_yellow_light
+Yellow,timeout,Red,turn_on_red_light
+Red,stop,Idle,turn_off_all_lights
+

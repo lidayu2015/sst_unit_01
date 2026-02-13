@@ -1,0 +1,2 @@
+cd D:/2026_01/23_uart_loopback/prj/simulation/modelsim
+do uart_loopback_run_msim_rtl_verilog.do

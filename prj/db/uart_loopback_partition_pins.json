@@ -1,0 +1,249 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "TxD",
+					"strict" : false
+				},
+				{
+					"name" : "TxDone",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[0]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[1]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[2]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[3]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[4]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[5]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[6]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[7]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[8]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[9]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[10]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[11]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[12]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[13]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[14]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[15]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[16]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[17]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[18]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[19]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[20]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[21]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[22]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[23]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[24]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[25]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[26]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[27]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[28]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[29]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[30]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPRXBUF[31]",
+					"strict" : false
+				},
+				{
+					"name" : "RXrdy",
+					"strict" : false
+				},
+				{
+					"name" : "RxFIFOEmpty",
+					"strict" : false
+				},
+				{
+					"name" : "RxErrorAll",
+					"strict" : false
+				},
+				{
+					"name" : "CLK",
+					"strict" : false
+				},
+				{
+					"name" : "nReset",
+					"strict" : false
+				},
+				{
+					"name" : "Data_CLK",
+					"strict" : false
+				},
+				{
+					"name" : "RxFIFORead",
+					"strict" : false
+				},
+				{
+					"name" : "TxCMD",
+					"strict" : false
+				},
+				{
+					"name" : "RxD",
+					"strict" : false
+				},
+				{
+					"name" : "TxFIFOWrite",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[14]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[15]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[12]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[13]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[10]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[11]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[8]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[9]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[7]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[6]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[5]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[4]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[3]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[2]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[1]",
+					"strict" : false
+				},
+				{
+					"name" : "EPPTXBUF[0]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

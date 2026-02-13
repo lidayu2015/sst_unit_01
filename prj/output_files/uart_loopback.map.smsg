@@ -1,0 +1,9 @@
+Warning (10268): Verilog HDL information at EPP.v(350): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 350
+Warning (10268): Verilog HDL information at EPP.v(368): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 368
+Warning (10268): Verilog HDL information at TxFCS.v(260): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxFCS.v Line: 260
+Warning (10268): Verilog HDL information at TxCON.v(193): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxCON.v Line: 193
+Warning (10268): Verilog HDL information at RxCON.v(102): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxCON.v Line: 102
+Warning (10268): Verilog HDL information at FlagIns.v(56): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagIns.v Line: 56
+Warning (10268): Verilog HDL information at ddecode.v(84): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/ddecode.v Line: 84
+Warning (10268): Verilog HDL information at clk_Div.v(54): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/clk_Div.v Line: 54
+Warning (10268): Verilog HDL information at ARQ.v(227): always construct contains both blocking and non-blocking assignments File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/ARQ.v Line: 227

@@ -1,0 +1,640 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/2026_01/23_uart_loopback/prj/simulation/modelsim
+T_opt
+!s110 1770283968
+VcH]`]0jDNcMdiAf;]3N[b1
+04 11 4 work main_ram_tb fast 0
+=1-a8934a88796b-698463c0-ef-4280
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work +acc
+n@_opt
+OL;O;10.4;61
+vARQ
+Z1 DXx6 sv_std 3 std 0 22 WmjPaeP=7F5?QFXzJ>D[Q2
+DXx4 work 10 ARQ_v_unit 0 22 =l^3@66_aNoAbl]d:4?8Z0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 <=4a`XPiTza8DVd7eolCm0
+Il`g2YbYzH0U14WCzDk6G73
+!s105 ARQ_v_unit
+S1
+R0
+Z3 w1770230656
+Z4 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/ARQ.v
+Z5 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/ARQ.v
+Z6 L0 34
+Z7 OL;L;10.4;61
+Z8 !s108 1770283965.172000
+Z9 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/ARQ.v|
+Z10 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/ARQ.v|
+!i113 0
+Z11 o-sv -work work
+Z12 !s92 -sv -work work +incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog
+n@a@r@q
+XARQ_v_unit
+R1
+V=l^3@66_aNoAbl]d:4?8Z0
+r1
+!s85 0
+31
+!i10b 1
+!s100 Zc9JV<hc7:AHT7RZhGSYa0
+I=l^3@66_aNoAbl]d:4?8Z0
+!i103 1
+S1
+R0
+R3
+R4
+R5
+Z13 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh
+L0 1
+R7
+R8
+R9
+R10
+!i113 0
+R11
+R12
+n@a@r@q_v_unit
+vcrc16_32
+R1
+Z14 !s110 1770283965
+!i10b 1
+!s100 z4cd7EN>1nS[7:FGlo=I63
+IoKI0gDYX_`Gmj3^ooBden0
+R2
+!s105 crc16_32_v_unit
+S1
+R0
+w1770206113
+8D:/2026_01/23_uart_loopback/rtl/epp_verilog/crc16_32.v
+FD:/2026_01/23_uart_loopback/rtl/epp_verilog/crc16_32.v
+L0 24
+R7
+r1
+!s85 0
+31
+!s108 1770283965.089000
+!s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/crc16_32.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/crc16_32.v|
+!i113 0
+R11
+R12
+vEPP
+R1
+DXx4 work 10 EPP_v_unit 0 22 F@J7<n@Bbgb3A[ZPQhlTU0
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 3hSHNNIhlGo2Fin`C<HYQ3
+IdVVhI;C>I::c8fOehBlNg1
+!s105 EPP_v_unit
+S1
+R0
+Z15 w1770276156
+Z16 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v
+Z17 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v
+R6
+R7
+Z18 !s108 1770283964.306000
+Z19 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v|
+Z20 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v|
+!i113 0
+R11
+R12
+n@e@p@p
+XEPP_v_unit
+R1
+VF@J7<n@Bbgb3A[ZPQhlTU0
+r1
+!s85 0
+31
+!i10b 1
+!s100 1z@AWL_CE>71cLAbj7`LB0
+IF@J7<n@Bbgb3A[ZPQhlTU0
+!i103 1
+S1
+R0
+R15
+R16
+R17
+R13
+L0 1
+R7
+R18
+R19
+R20
+!i113 0
+R11
+R12
+n@e@p@p_v_unit
+vFlagDet
+R1
+DXx4 work 14 FlagDet_v_unit 0 22 dd=OS4Ol7coNJg=R4R4`S1
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 aZ[4Sz17V6POMH18zKm993
+I5z;Z<k]Xz]2XCC_Y2ckDh0
+!s105 FlagDet_v_unit
+S1
+R0
+Z21 w1770219591
+Z22 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagDet.v
+Z23 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagDet.v
+R6
+R7
+Z24 !s108 1770283965.001000
+Z25 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagDet.v|
+Z26 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagDet.v|
+!i113 0
+R11
+R12
+n@flag@det
+XFlagDet_v_unit
+R1
+Vdd=OS4Ol7coNJg=R4R4`S1
+r1
+!s85 0
+31
+!i10b 1
+!s100 >hhCF^XIa_afVgP`DoSN`2
+Idd=OS4Ol7coNJg=R4R4`S1
+!i103 1
+S1
+R0
+R21
+R22
+R23
+R13
+L0 1
+R7
+R24
+R25
+R26
+!i113 0
+R11
+R12
+n@flag@det_v_unit
+vFlagIns
+R1
+DXx4 work 14 FlagIns_v_unit 0 22 >:1LgCSo49fWN?SLgo`US0
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 ZH5TSYlMBm`W8:zA;2G1W1
+IlF2z2k3cY;cDQEHK1haWk1
+!s105 FlagIns_v_unit
+S1
+R0
+Z27 w1770260179
+Z28 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagIns.v
+Z29 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagIns.v
+Z30 L0 41
+R7
+Z31 !s108 1770283964.914000
+Z32 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagIns.v|
+Z33 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/FlagIns.v|
+!i113 0
+R11
+R12
+n@flag@ins
+XFlagIns_v_unit
+R1
+V>:1LgCSo49fWN?SLgo`US0
+r1
+!s85 0
+31
+!i10b 1
+!s100 0Ad]o`f1gaJ]PbcXX;UGa1
+I>:1LgCSo49fWN?SLgo`US0
+!i103 1
+S1
+R0
+R27
+R28
+R29
+R13
+L0 1
+R7
+R31
+R32
+R33
+!i113 0
+R11
+R12
+n@flag@ins_v_unit
+vmain_ram
+R1
+R14
+!i10b 1
+!s100 Vd4Vl0aIzf1Dn_2I2zeXn2
+IVVnlFGA28`E2:i0loKjkP2
+R2
+!s105 main_ram_v_unit
+S1
+R0
+w1770283952
+8D:/2026_01/23_uart_loopback/prj/main_ram.v
+FD:/2026_01/23_uart_loopback/prj/main_ram.v
+Z34 L0 39
+R7
+r1
+!s85 0
+31
+!s108 1770283965.260000
+!s107 D:/2026_01/23_uart_loopback/prj/main_ram.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/prj/main_ram.v|
+!i113 0
+R11
+R12
+vmain_ram_tb
+R1
+R14
+!i10b 1
+!s100 XkIE]f3B2AXodk`<VQgcQ2
+I6`C9iF;ND5;O?To5cClRc3
+R2
+!s105 tb_ram_sv_unit
+S1
+R0
+w1770283583
+8D:/2026_01/23_uart_loopback/prj/../sim/tb/tb_ram.sv
+FD:/2026_01/23_uart_loopback/prj/../sim/tb/tb_ram.sv
+L0 3
+R7
+r1
+!s85 0
+31
+!s108 1770283965.341000
+!s107 D:/2026_01/23_uart_loopback/prj/../sim/tb/tb_ram.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/prj/../sim/tb|D:/2026_01/23_uart_loopback/prj/../sim/tb/tb_ram.sv|
+!i113 0
+R11
+!s92 -sv -work work +incdir+D:/2026_01/23_uart_loopback/prj/../sim/tb
+vRX_FIFO_EPP
+R1
+Z35 !s110 1770283964
+!i10b 1
+!s100 6D`zFCcE=@e@9@Y:Y5glW1
+I@cH_;b6^GQEZjil]QG2QD2
+R2
+!s105 RX_FIFO_EPP_v_unit
+S1
+R0
+w1770219005
+8D:/2026_01/23_uart_loopback/prj/RX_FIFO_EPP.v
+FD:/2026_01/23_uart_loopback/prj/RX_FIFO_EPP.v
+R34
+R7
+r1
+!s85 0
+31
+!s108 1770283964.176000
+!s107 D:/2026_01/23_uart_loopback/prj/RX_FIFO_EPP.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/prj|D:/2026_01/23_uart_loopback/prj/RX_FIFO_EPP.v|
+!i113 0
+R11
+Z36 !s92 -sv -work work +incdir+D:/2026_01/23_uart_loopback/prj
+n@r@x_@f@i@f@o_@e@p@p
+vRxBuff
+R1
+DXx4 work 13 RxBuff_v_unit 0 22 6_[5GzeOa6k6HDBJbJMzP2
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 @Uc2ROAEc@[9Cc`X99Ia01
+IcgnLm@fB?4I0YCF>FNEjj2
+!s105 RxBuff_v_unit
+S1
+R0
+Z37 w1770262554
+Z38 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxBuff.v
+Z39 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/RxBuff.v
+R30
+R7
+Z40 !s108 1770283964.826000
+Z41 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxBuff.v|
+Z42 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxBuff.v|
+!i113 0
+R11
+R12
+n@rx@buff
+XRxBuff_v_unit
+R1
+V6_[5GzeOa6k6HDBJbJMzP2
+r1
+!s85 0
+31
+!i10b 1
+!s100 ifPh2d@8kSD:8ObSN7iMQ0
+I6_[5GzeOa6k6HDBJbJMzP2
+!i103 1
+S1
+R0
+R37
+R38
+R39
+R13
+L0 1
+R7
+R40
+R41
+R42
+!i113 0
+R11
+R12
+n@rx@buff_v_unit
+vRXCON
+R1
+DXx4 work 12 RxCON_v_unit 0 22 AK9GgQC`o@zQLk4LW>@f93
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 Yh48IPGzfo7jZPYF=`fB63
+I=Zz0JiYIaa9S>Ejcb2`A03
+!s105 RxCON_v_unit
+S1
+R0
+R21
+Z43 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxCON.v
+Z44 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/RxCON.v
+R6
+R7
+Z45 !s108 1770283964.739000
+Z46 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxCON.v|
+Z47 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxCON.v|
+!i113 0
+R11
+R12
+n@r@x@c@o@n
+XRxCON_v_unit
+R1
+VAK9GgQC`o@zQLk4LW>@f93
+r1
+!s85 0
+31
+!i10b 1
+!s100 i03hd:e4;MhQAOV^2mDGz2
+IAK9GgQC`o@zQLk4LW>@f93
+!i103 1
+S1
+R0
+R21
+R43
+R44
+R13
+L0 1
+R7
+R45
+R46
+R47
+!i113 0
+R11
+R12
+n@rx@c@o@n_v_unit
+vRXFCS
+R1
+DXx4 work 12 RxFCS_v_unit 0 22 ]?;:1lXn8m0NPh7b;g;kK2
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 @GCI;Me9WY>oUVC0];WSR1
+Imn]bXUAUZb8n0@<>RMO@_1
+!s105 RxFCS_v_unit
+S1
+R0
+Z48 w1770260437
+Z49 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxFCS.v
+Z50 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/RxFCS.v
+L0 48
+R7
+Z51 !s108 1770283964.653000
+Z52 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxFCS.v|
+Z53 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/RxFCS.v|
+!i113 0
+R11
+R12
+n@r@x@f@c@s
+XRxFCS_v_unit
+R1
+V]?;:1lXn8m0NPh7b;g;kK2
+r1
+!s85 0
+31
+!i10b 1
+!s100 Zc^`Qb`][DDA89dnai7PL1
+I]?;:1lXn8m0NPh7b;g;kK2
+!i103 1
+S1
+R0
+R48
+R49
+R50
+R13
+L0 1
+R7
+R51
+R52
+R53
+!i113 0
+R11
+R12
+n@rx@f@c@s_v_unit
+vTX_FIFO_EPP
+R1
+R35
+!i10b 1
+!s100 95C3BEjSD_go78]22I7dC0
+IBFY`4THZ<];ZR@Y6<>Q002
+R2
+!s105 TX_FIFO_EPP_v_unit
+S1
+R0
+w1770229330
+8D:/2026_01/23_uart_loopback/prj/TX_FIFO_EPP.v
+FD:/2026_01/23_uart_loopback/prj/TX_FIFO_EPP.v
+R34
+R7
+r1
+!s85 0
+31
+!s108 1770283964.236000
+!s107 D:/2026_01/23_uart_loopback/prj/TX_FIFO_EPP.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/prj|D:/2026_01/23_uart_loopback/prj/TX_FIFO_EPP.v|
+!i113 0
+R11
+R36
+n@t@x_@f@i@f@o_@e@p@p
+vTxBuff
+R1
+DXx4 work 13 TxBuff_v_unit 0 22 LIT9l6GEhkm:DOM[MZFFM0
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 3m>4oE]E69@Jb;EU0j@mY0
+I1o91<W0d1ozDQFWHGSi5h2
+!s105 TxBuff_v_unit
+S1
+R0
+Z54 w1770230906
+Z55 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxBuff.v
+Z56 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/TxBuff.v
+R6
+R7
+Z57 !s108 1770283964.566000
+Z58 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxBuff.v|
+Z59 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxBuff.v|
+!i113 0
+R11
+R12
+n@tx@buff
+XTxBuff_v_unit
+R1
+VLIT9l6GEhkm:DOM[MZFFM0
+r1
+!s85 0
+31
+!i10b 1
+!s100 O>Hlb9=G9^X1<YNaoaXKg0
+ILIT9l6GEhkm:DOM[MZFFM0
+!i103 1
+S1
+R0
+R54
+R55
+R56
+R13
+L0 1
+R7
+R57
+R58
+R59
+!i113 0
+R11
+R12
+n@tx@buff_v_unit
+vTXCON
+R1
+DXx4 work 12 TxCON_v_unit 0 22 NZNX4M1NZJB4NBnln>=KN1
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 UjP];EnFR@^HC[=Yb4Q[K0
+I:LLIX=QUZKO5mIKDHo>Le3
+!s105 TxCON_v_unit
+S1
+R0
+R21
+Z60 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxCON.v
+Z61 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/TxCON.v
+R6
+R7
+Z62 !s108 1770283964.478000
+Z63 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxCON.v|
+Z64 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxCON.v|
+!i113 0
+R11
+R12
+n@t@x@c@o@n
+XTxCON_v_unit
+R1
+VNZNX4M1NZJB4NBnln>=KN1
+r1
+!s85 0
+31
+!i10b 1
+!s100 [8`<^dX7EZlUHCeRdHgNI3
+INZNX4M1NZJB4NBnln>=KN1
+!i103 1
+S1
+R0
+R21
+R60
+R61
+R13
+L0 1
+R7
+R62
+R63
+R64
+!i113 0
+R11
+R12
+n@tx@c@o@n_v_unit
+vTxFcs
+R1
+DXx4 work 12 TxFCS_v_unit 0 22 C82TRkUUkU:?SR6X>9EF00
+R2
+r1
+!s85 0
+31
+!i10b 1
+!s100 Za5G`HXPPmb6>9N;1UdAn2
+II`S:L5PoHLV^aM5T;Me4P0
+!s105 TxFCS_v_unit
+S1
+R0
+Z65 w1770260091
+Z66 8D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxFCS.v
+Z67 FD:/2026_01/23_uart_loopback/rtl/epp_verilog/TxFCS.v
+R6
+R7
+Z68 !s108 1770283964.391000
+Z69 !s107 D:/2026_01/23_uart_loopback/rtl/epp_verilog/epp_define.vh|D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxFCS.v|
+Z70 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/2026_01/23_uart_loopback/rtl/epp_verilog|D:/2026_01/23_uart_loopback/rtl/epp_verilog/TxFCS.v|
+!i113 0
+R11
+R12
+n@tx@fcs
+XTxFCS_v_unit
+R1
+VC82TRkUUkU:?SR6X>9EF00
+r1
+!s85 0
+31
+!i10b 1
+!s100 [nQM2zHR0E2S52`1oJgAX2
+IC82TRkUUkU:?SR6X>9EF00
+!i103 1
+S1
+R0
+R65
+R66
+R67
+R13
+L0 1
+R7
+R68
+R69
+R70
+!i113 0
+R11
+R12
+n@tx@f@c@s_v_unit

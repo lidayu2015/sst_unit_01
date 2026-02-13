@@ -1,0 +1,169 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 2018  Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License 
+# Subscription Agreement, the Intel Quartus Prime License Agreement,
+# the Intel FPGA IP License Agreement, or other applicable license
+# agreement, including, without limitation, that your use is for
+# the sole purpose of programming logic devices manufactured by
+# Intel and sold by Intel or its authorized distributors.  Please
+# refer to the applicable agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus Prime
+# Version 18.0.0 Build 614 04/24/2018 SJ Standard Edition
+# Date created = 16:01:03  April 12, 2024
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		uart_loopback_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus Prime software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE10F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY EPP
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 18.0.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "16:01:03  APRIL 12, 2024"
+set_global_assignment -name LAST_QUARTUS_VERSION "18.0.0 Standard Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim (Verilog)"
+set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+set_global_assignment -name EDA_TEST_BENCH_ENABLE_STATUS TEST_BENCH_MODE -section_id eda_simulation
+set_global_assignment -name EDA_NATIVELINK_SIMULATION_TEST_BENCH tb_epp -section_id eda_simulation
+set_global_assignment -name EDA_TEST_BENCH_NAME tb_uart_loopback -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id tb_uart_loopback
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME tb_uart_loopback -section_id tb_uart_loopback
+set_location_assignment PIN_M2 -to sys_clk
+set_location_assignment PIN_M1 -to sys_rst_n
+set_location_assignment PIN_B8 -to uart_rxd
+set_location_assignment PIN_C3 -to uart_txd
+set_location_assignment PIN_D9 -to seg_led[7]
+set_location_assignment PIN_N11 -to seg_led[5]
+set_location_assignment PIN_M11 -to seg_led[0]
+set_location_assignment PIN_N12 -to seg_led[1]
+set_location_assignment PIN_C9 -to seg_led[2]
+set_location_assignment PIN_N13 -to seg_led[3]
+set_location_assignment PIN_M10 -to seg_led[4]
+set_location_assignment PIN_P11 -to seg_led[6]
+set_location_assignment PIN_N16 -to seg_sel[0]
+set_location_assignment PIN_N15 -to seg_sel[1]
+set_location_assignment PIN_P16 -to seg_sel[2]
+set_location_assignment PIN_P15 -to seg_sel[3]
+set_location_assignment PIN_R16 -to seg_sel[4]
+set_location_assignment PIN_T15 -to seg_sel[5]
+set_location_assignment PIN_D11 -to led[0]
+set_location_assignment PIN_C11 -to led[1]
+set_location_assignment PIN_E10 -to led[2]
+set_location_assignment PIN_F9 -to led[3]
+set_global_assignment -name EDA_TEST_BENCH_NAME tb_pi_top -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id tb_pi_top
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME tb_pi_top -section_id tb_pi_top
+set_location_assignment PIN_E16 -to key[0]
+set_location_assignment PIN_E15 -to key[1]
+set_location_assignment PIN_M15 -to key[2]
+set_location_assignment PIN_M16 -to key[3]
+set_global_assignment -name ENABLE_SIGNALTAP ON
+set_global_assignment -name USE_SIGNALTAP_FILE stp1.stp
+set_global_assignment -name PARTITION_NETLIST_TYPE POST_FIT -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sys_clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sys_rst_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to uart_rxd
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to uart_txd
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to led[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to led[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to led[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to led[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_led
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_sel[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_sel[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_sel[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_sel[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_sel[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_sel[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to seg_sel
+set_global_assignment -name VERILOG_INPUT_VERSION SYSTEMVERILOG_2005
+set_global_assignment -name VERILOG_SHOW_LMF_MAPPING_MESSAGES OFF
+set_global_assignment -name EDA_TEST_BENCH_NAME tb_epp -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id tb_epp
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME tb_epp -section_id tb_epp
+set_global_assignment -name EDA_TEST_BENCH_FILE ../sim/tb/tb_uart_loopback.v -section_id tb_uart_loopback
+set_global_assignment -name EDA_TEST_BENCH_FILE ../sim/tb/tb_pi_top.sv -section_id tb_pi_top
+set_global_assignment -name EDA_TEST_BENCH_FILE ../sim/tb/tb_epp.sv -section_id tb_epp
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+set_global_assignment -name VERILOG_INCLUDE_FILE ../rtl/epp_verilog/epp_define.vh
+set_global_assignment -name SOURCE_FILE ../rtl/epp_verilog/Tx_FIFO_Manthester.cmp
+set_global_assignment -name SOURCE_FILE ../rtl/epp_verilog/Rx_FIFO_Manthester.cmp
+set_global_assignment -name QIP_FILE ../rtl/epp_verilog/Tx_FIFO_Manthester.qip
+set_global_assignment -name QIP_FILE ../rtl/epp_verilog/Rx_FIFO_Manthester.qip
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/EPP.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/TxFCS.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/TxCON.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/TxBuff.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/RxFCS.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/RxCON.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/RxBuff.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/FlagIns.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/FlagDet.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/ddecode.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/dcode.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/dcdecode.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/DataProcess.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/crc16_32.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/clk_Div.v
+set_global_assignment -name VERILOG_FILE ../rtl/epp_verilog/ARQ.v
+set_global_assignment -name VERILOG_FILE ../rtl/key_debounce.v
+set_global_assignment -name VERILOG_FILE ../rtl/system_top.v
+set_global_assignment -name VERILOG_FILE ../rtl/system_run_state_machine.v
+set_global_assignment -name VERILOG_FILE ../rtl/pi_top/pi_controller.v
+set_global_assignment -name VERILOG_FILE ../rtl/uart_process.v
+set_global_assignment -name VERILOG_FILE ../rtl/seg_led.v
+set_global_assignment -name VERILOG_FILE ../rtl/binary2bcd.v
+set_global_assignment -name TCL_SCRIPT_FILE ../doc/uart_loopback.tcl
+set_global_assignment -name VERILOG_FILE ../rtl/uart_tx.v
+set_global_assignment -name VERILOG_FILE ../rtl/uart_rx.v
+set_global_assignment -name VERILOG_FILE ../rtl/uart_loopback.v
+set_global_assignment -name QIP_FILE uart_tx_fifo.qip
+set_global_assignment -name QIP_FILE tx_fifo.qip
+set_global_assignment -name TCL_SCRIPT_FILE ../pin.tcl
+set_global_assignment -name QIP_FILE ../rtl/pi_top/lpm_mult_inst.qip
+set_global_assignment -name QIP_FILE sys_clk.qip
+set_global_assignment -name VERILOG_FILE sys_clk.v
+set_global_assignment -name SIGNALTAP_FILE stp1.stp
+set_global_assignment -name QIP_FILE TX_FIFO_EPP.qip
+set_global_assignment -name QIP_FILE RX_FIFO_EPP.qip
+set_global_assignment -name QIP_FILE main_ram.qip
+set_global_assignment -name SLD_FILE db/stp1_auto_stripped.stp

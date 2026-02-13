@@ -1,0 +1,532 @@
+Partition Merge report for uart_loopback
+Wed Feb 04 23:39:08 2026
+Quartus Prime Version 18.0.0 Build 614 04/24/2018 SJ Standard Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Partition Merge Summary
+  3. Partition Merge Netlist Types Used
+  4. Partition Merge Partition Statistics
+  5. Partition Merge Partition Pin Processing
+  6. Partition Merge Resource Usage Summary
+  7. Partition Merge RAM Summary
+  8. Partition Merge Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++--------------------------------------------------------------------------------------+
+; Partition Merge Summary                                                              ;
++------------------------------------+-------------------------------------------------+
+; Partition Merge Status             ; Successful - Wed Feb 04 23:39:08 2026           ;
+; Quartus Prime Version              ; 18.0.0 Build 614 04/24/2018 SJ Standard Edition ;
+; Revision Name                      ; uart_loopback                                   ;
+; Top-level Entity Name              ; EPP                                             ;
+; Family                             ; Cyclone IV E                                    ;
+; Total logic elements               ; 944                                             ;
+;     Total combinational functions  ; 764                                             ;
+;     Dedicated logic registers      ; 630                                             ;
+; Total registers                    ; 630                                             ;
+; Total pins                         ; 76                                              ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 512                                             ;
+; Embedded Multiplier 9-bit elements ; 0                                               ;
+; Total PLLs                         ; 0                                               ;
++------------------------------------+-------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Partition Merge Netlist Types Used                                                                                            ;
++--------------------------------+----------------+-------------------+------------------------+--------------------------------+
+; Partition Name                 ; Partition Type ; Netlist Type Used ; Netlist Type Requested ; Partition Contents             ;
++--------------------------------+----------------+-------------------+------------------------+--------------------------------+
+; Top                            ; User-created   ; Source File       ; Post-Fit               ;                                ;
+; hard_block:auto_generated_inst ; Auto-generated ; Source File       ; Source File            ; hard_block:auto_generated_inst ;
++--------------------------------+----------------+-------------------+------------------------+--------------------------------+
+
+
++-------------------------------------------------------------------------------------+
+; Partition Merge Partition Statistics                                                ;
++---------------------------------------------+------+--------------------------------+
+; Statistic                                   ; Top  ; hard_block:auto_generated_inst ;
++---------------------------------------------+------+--------------------------------+
+; Estimated Total logic elements              ; 944  ; 0                              ;
+;                                             ;      ;                                ;
+; Total combinational functions               ; 764  ; 0                              ;
+; Logic element usage by number of LUT inputs ;      ;                                ;
+;     -- 4 input functions                    ; 287  ; 0                              ;
+;     -- 3 input functions                    ; 104  ; 0                              ;
+;     -- <=2 input functions                  ; 373  ; 0                              ;
+;                                             ;      ;                                ;
+; Logic elements by mode                      ;      ;                                ;
+;     -- normal mode                          ; 574  ; 0                              ;
+;     -- arithmetic mode                      ; 190  ; 0                              ;
+;                                             ;      ;                                ;
+; Total registers                             ; 630  ; 0                              ;
+;     -- Dedicated logic registers            ; 630  ; 0                              ;
+;     -- I/O registers                        ; 0    ; 0                              ;
+;                                             ;      ;                                ;
+; Virtual pins                                ; 0    ; 0                              ;
+; I/O pins                                    ; 76   ; 0                              ;
+; Embedded Multiplier 9-bit elements          ; 0    ; 0                              ;
+; Total memory bits                           ; 512  ; 0                              ;
+; Total RAM block bits                        ; 0    ; 0                              ;
+;                                             ;      ;                                ;
+; Connections                                 ;      ;                                ;
+;     -- Input Connections                    ; 0    ; 0                              ;
+;     -- Registered Input Connections         ; 0    ; 0                              ;
+;     -- Output Connections                   ; 0    ; 0                              ;
+;     -- Registered Output Connections        ; 0    ; 0                              ;
+;                                             ;      ;                                ;
+; Internal Connections                        ;      ;                                ;
+;     -- Total Connections                    ; 5045 ; 0                              ;
+;     -- Registered Connections               ; 2058 ; 0                              ;
+;                                             ;      ;                                ;
+; External Connections                        ;      ;                                ;
+;     -- Top                                  ; 0    ; 0                              ;
+;     -- hard_block:auto_generated_inst       ; 0    ; 0                              ;
+;                                             ;      ;                                ;
+; Partition Interface                         ;      ;                                ;
+;     -- Input Ports                          ; 39   ; 0                              ;
+;     -- Output Ports                         ; 37   ; 0                              ;
+;     -- Bidir Ports                          ; 0    ; 0                              ;
+;                                             ;      ;                                ;
+; Registered Ports                            ;      ;                                ;
+;     -- Registered Input Ports               ; 0    ; 0                              ;
+;     -- Registered Output Ports              ; 0    ; 0                              ;
+;                                             ;      ;                                ;
+; Port Connectivity                           ;      ;                                ;
+;     -- Input Ports driven by GND            ; 0    ; 0                              ;
+;     -- Output Ports driven by GND           ; 0    ; 0                              ;
+;     -- Input Ports driven by VCC            ; 0    ; 0                              ;
+;     -- Output Ports driven by VCC           ; 0    ; 0                              ;
+;     -- Input Ports with no Source           ; 0    ; 0                              ;
+;     -- Output Ports with no Source          ; 0    ; 0                              ;
+;     -- Input Ports with no Fanout           ; 0    ; 0                              ;
+;     -- Output Ports with no Fanout          ; 0    ; 0                              ;
++---------------------------------------------+------+--------------------------------+
+Note: Resource usage numbers presented for Partitions containing post-synthesis logic are estimates.  For Partitions containing post-fit logic, resource usage numbers are accurate based on previous placement information.  Actual Fitter results may vary depending on current Fitter Preservation Level assignments.
+
+
++---------------------------------------------------------------------------------+
+; Partition Merge Partition Pin Processing                                        ;
++----------------------------+-----------+---------------+----------+-------------+
+; Name                       ; Partition ; Type          ; Location ; Status      ;
++----------------------------+-----------+---------------+----------+-------------+
+; CLK                        ; Top       ; Input Port    ; n/a      ;             ;
+;     -- CLK                 ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- CLK~input           ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; Data_CLK                   ; Top       ; Input Port    ; n/a      ;             ;
+;     -- Data_CLK            ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- Data_CLK~input      ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[0]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[0]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[0]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[10]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[10]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[10]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[11]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[11]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[11]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[12]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[12]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[12]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[13]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[13]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[13]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[14]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[14]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[14]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[15]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[15]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[15]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[16]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[16]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[16]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[17]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[17]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[17]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[18]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[18]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[18]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[19]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[19]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[19]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[1]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[1]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[1]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[20]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[20]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[20]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[21]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[21]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[21]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[22]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[22]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[22]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[23]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[23]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[23]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[24]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[24]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[24]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[25]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[25]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[25]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[26]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[26]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[26]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[27]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[27]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[27]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[28]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[28]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[28]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[29]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[29]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[29]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[2]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[2]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[2]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[30]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[30]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[30]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[31]               ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[31]        ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[31]~output ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[3]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[3]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[3]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[4]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[4]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[4]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[5]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[5]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[5]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[6]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[6]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[6]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[7]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[7]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[7]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[8]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[8]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[8]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPRXBUF[9]                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- EPPRXBUF[9]         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- EPPRXBUF[9]~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[0]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[0]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[0]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[10]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[10]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[10]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[11]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[11]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[11]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[12]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[12]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[12]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[13]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[13]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[13]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[14]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[14]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[14]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[15]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[15]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[15]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[16]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[16]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[16]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[17]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[17]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[17]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[18]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[18]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[18]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[19]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[19]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[19]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[1]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[1]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[1]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[20]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[20]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[20]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[21]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[21]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[21]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[22]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[22]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[22]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[23]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[23]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[23]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[24]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[24]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[24]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[25]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[25]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[25]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[26]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[26]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[26]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[27]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[27]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[27]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[28]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[28]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[28]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[29]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[29]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[29]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[2]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[2]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[2]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[30]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[30]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[30]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[31]               ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[31]        ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[31]~input  ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[3]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[3]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[3]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[4]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[4]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[4]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[5]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[5]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[5]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[6]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[6]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[6]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[7]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[7]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[7]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[8]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[8]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[8]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; EPPTXBUF[9]                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- EPPTXBUF[9]         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- EPPTXBUF[9]~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; RXrdy                      ; Top       ; Output Port   ; n/a      ;             ;
+;     -- RXrdy               ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- RXrdy~output        ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; RxD                        ; Top       ; Input Port    ; n/a      ;             ;
+;     -- RxD                 ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- RxD~input           ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; RxErrorAll                 ; Top       ; Output Port   ; n/a      ;             ;
+;     -- RxErrorAll          ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- RxErrorAll~output   ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; RxFIFOEmpty                ; Top       ; Output Port   ; n/a      ;             ;
+;     -- RxFIFOEmpty         ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- RxFIFOEmpty~output  ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; RxFIFORead                 ; Top       ; Input Port    ; n/a      ;             ;
+;     -- RxFIFORead          ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- RxFIFORead~input    ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; TxCMD                      ; Top       ; Input Port    ; n/a      ;             ;
+;     -- TxCMD               ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- TxCMD~input         ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; TxD                        ; Top       ; Output Port   ; n/a      ;             ;
+;     -- TxD                 ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- TxD~output          ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; TxDone                     ; Top       ; Output Port   ; n/a      ;             ;
+;     -- TxDone              ; Top       ; Output Pad    ; Unplaced ; Synthesized ;
+;     -- TxDone~output       ; Top       ; Output Buffer ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; TxFIFOWrite                ; Top       ; Input Port    ; n/a      ;             ;
+;     -- TxFIFOWrite         ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- TxFIFOWrite~input   ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
+; nReset                     ; Top       ; Input Port    ; n/a      ;             ;
+;     -- nReset              ; Top       ; Input Pad     ; Unplaced ; Synthesized ;
+;     -- nReset~input        ; Top       ; Input Buffer  ; Unplaced ; Synthesized ;
+;                            ;           ;               ;          ;             ;
++----------------------------+-----------+---------------+----------+-------------+
+
+
++---------------------------------------------------------+
+; Partition Merge Resource Usage Summary                  ;
++---------------------------------------------+-----------+
+; Resource                                    ; Usage     ;
++---------------------------------------------+-----------+
+; Estimated Total logic elements              ; 944       ;
+;                                             ;           ;
+; Total combinational functions               ; 764       ;
+; Logic element usage by number of LUT inputs ;           ;
+;     -- 4 input functions                    ; 287       ;
+;     -- 3 input functions                    ; 104       ;
+;     -- <=2 input functions                  ; 373       ;
+;                                             ;           ;
+; Logic elements by mode                      ;           ;
+;     -- normal mode                          ; 574       ;
+;     -- arithmetic mode                      ; 190       ;
+;                                             ;           ;
+; Total registers                             ; 630       ;
+;     -- Dedicated logic registers            ; 630       ;
+;     -- I/O registers                        ; 0         ;
+;                                             ;           ;
+; I/O pins                                    ; 76        ;
+; Total memory bits                           ; 512       ;
+;                                             ;           ;
+; Embedded Multiplier 9-bit elements          ; 0         ;
+;                                             ;           ;
+; Maximum fan-out node                        ; CLK~input ;
+; Maximum fan-out                             ; 577       ;
+; Total fan-out                               ; 4981      ;
+; Average fan-out                             ; 3.16      ;
++---------------------------------------------+-----------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Partition Merge RAM Summary                                                                                                                                                                                                                           ;
++---------------------------------------------------------------------------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+------+------+
+; Name                                                                                                                                              ; Type ; Mode             ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size ; MIF  ;
++---------------------------------------------------------------------------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+------+------+
+; RxBuff:U5_RxBUFF|RX_FIFO_EPP:U10|dcfifo_mixed_widths:dcfifo_mixed_widths_component|dcfifo_7sl1:auto_generated|altsyncram_ij31:fifo_ram|ALTSYNCRAM ; AUTO ; Simple Dual Port ; 16           ; 16           ; 8            ; 32           ; 256  ; None ;
+; TxBuff:U1_TxBuff|TX_FIFO_EPP:U10|dcfifo_mixed_widths:dcfifo_mixed_widths_component|dcfifo_7sl1:auto_generated|altsyncram_ij31:fifo_ram|ALTSYNCRAM ; AUTO ; Simple Dual Port ; 16           ; 16           ; 8            ; 32           ; 256  ; None ;
++---------------------------------------------------------------------------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+------+------+
+
+
++--------------------------+
+; Partition Merge Messages ;
++--------------------------+
+Warning (125092): Tcl Script File uart_tx_fifo.qip not found
+    Info (125063): set_global_assignment -name QIP_FILE uart_tx_fifo.qip
+Info: *******************************************************************
+Info: Running Quartus Prime Partition Merge
+    Info: Version 18.0.0 Build 614 04/24/2018 SJ Standard Edition
+    Info: Processing started: Wed Feb 04 23:39:07 2026
+Info: Command: quartus_cdb --read_settings_files=off --write_settings_files=off uart_loopback -c uart_loopback --merge=on
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Warning (35010): Previously generated Fitter netlist for partition "Top" is older than current Synthesis netlist -- using the current Synthesis netlist instead to ensure that the latest source changes are included
+    Info (35011): Set the option to Ignore source file changes to force the Quartus Prime software to always use a previously generated Fitter netlist
+Info (35007): Using synthesis netlist for partition "Top"
+Info (35002): Resolved and merged 1 partition(s)
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 16 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "EPPTXBUF[16]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[17]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[18]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[19]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[20]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[21]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[22]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[23]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[24]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[25]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[26]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[27]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[28]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[29]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[30]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+    Warning (15610): No output dependent on input pin "EPPTXBUF[31]" File: D:/2026_01/23_uart_loopback/rtl/epp_verilog/EPP.v Line: 42
+Info (21057): Implemented 1054 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 39 input pins
+    Info (21059): Implemented 37 output pins
+    Info (21061): Implemented 946 logic cells
+    Info (21064): Implemented 32 RAM segments
+Info: Quartus Prime Partition Merge was successful. 0 errors, 20 warnings
+    Info: Peak virtual memory: 4687 megabytes
+    Info: Processing ended: Wed Feb 04 23:39:08 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+
